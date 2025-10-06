@@ -1,0 +1,86 @@
+﻿############################
+# Visual Studio / .NET
+############################
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Tt]est[Rr]esult*/
+[TestResults]/
+*.trx
+*.coverage*
+*.gcov
+
+# VS specific
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+# Old-style packages folder (packages.config)
+packages/*
+!packages/build/
+!packages/repositories.config
+
+# Publish / output
+out/
+publish/
+*.Publish.xml
+
+# DotCover / Code Coverage
+*.dotCover
+
+# User-specific settings
+*.rsuser
+*.DotSettings.user
+
+# Azure Functions local settings
+**/local.settings.json
+
+# Secrets / local overrides
+secrets.json
+appsettings.*.local.json
+
+############################
+# JetBrains Rider / ReSharper
+############################
+.idea/
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/shelf/
+*.sln.iml
+
+############################
+# Common OS cruft
+############################
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+############################
+# Frontend (if present)
+############################
+node_modules/
+dist/
+build/
+coverage/
+
+############################
+# Misc
+############################
+*.bak
+*.swp
+*.sqlite
+*.db
